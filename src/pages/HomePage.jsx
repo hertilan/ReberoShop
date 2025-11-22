@@ -7,6 +7,7 @@ export function HomePage () {
     return (
         <>
             <title>ReberoShop</title>
+            <link rel="icon" href="home-favicon.png" />
             <Header />
 
             <div className="home-page">
