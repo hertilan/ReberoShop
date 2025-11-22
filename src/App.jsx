@@ -2,8 +2,9 @@ import { Routes,Route } from 'react-router'
 import { HomePage } from './pages/HomePage'
 import { OrdersPage } from './pages/OrdersPage'
 import { TrackingPage } from './pages/TrackingPage'
-import './App.css'
 import { CheckoutPage } from './pages/checkout/CheckoutPage'
+import { NotFoundPage } from './pages/NotFoundPage'
+import './App.css'
 
 function App() {
   
@@ -14,6 +15,7 @@ function App() {
         <Route path="/checkout" element={<CheckoutPage />} />
         <Route path="/orders" element={<OrdersPage />} />
         <Route path="/tracking" element={<TrackingPage />} />
+        <Route path='*' element={<NotFoundPage />} />
       </Routes>
       
     </>
