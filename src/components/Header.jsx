@@ -1,14 +1,16 @@
 import { NavLink } from 'react-router'
 import './header.css'
+import  Logowhite  from '../assets/images/logo-white.png'
+import  MobileLogowhite  from '../assets/images/mobile-logo-white.png'
 export function Header() {
     return (
         <div className="header">
             <div className="left-section">
                 <NavLink to="/" className="header-link">
                     <img className="logo"
-                        src="images/logo-white.png" />
+                        src={Logowhite} />
                     <img className="mobile-logo"
-                        src="images/mobile-logo-white.png" />
+                        src={MobileLogowhite} />
                 </NavLink>
             </div>
 
