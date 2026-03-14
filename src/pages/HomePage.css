@@ -155,3 +155,9 @@
   height: 34px;
   margin-top: 1px;
 }
+
+.home-page .search-results-label {
+  padding: 16px 25px 0;
+  font-size: 16px;
+  color: rgb(33, 33, 33);
+}
